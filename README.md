@@ -1,3 +1,5 @@
+> Portfolio fork of [M4rgs/ft_transcendence](https://github.com/M4rgs/ft_transcendence). This is a team project; the original credits and commit history are preserved.
+
 *This project has been created as part of the 42 curriculum by tamounir, abouabba, hrami, yhajji.*
 
 # MOQAF — Local Services Marketplace
@@ -61,10 +63,13 @@ Running parts outside Docker additionally requires:
 
 ### Configure environment
 
-Create a `.env` file in the repository root before starting Compose. The
-repository does not currently include a safe `.env.example`; use the variable
-names below and supply your own local/deployment values. Do not commit the
-`.env` file or paste real secret values into documentation.
+Copy the blank environment template from the repository root:
+
+```bash
+cp .env.example .env
+```
+
+Populate the required variables below with your own local values before starting Docker Compose. Never commit `.env` or paste real secrets into documentation.
 
 | Variables | Purpose |
 | --- | --- |
