@@ -1,5 +1,12 @@
 > Portfolio fork of [M4rgs/ft_transcendence](https://github.com/M4rgs/ft_transcendence). This is a team project; the original credits and commit history are preserved.
 
+## Product preview
+
+![Two illustrative Moqaf screens: booking analytics with monthly revenue, and a customer–worker chat](moqaf-preview.svg)
+
+*Mockups using fictional sample data, not screenshots of the running app.*
+
+
 *This project has been created as part of the 42 curriculum by tamounir, abouabba, hrami, yhajji.*
 
 # MOQAF — Local Services Marketplace
